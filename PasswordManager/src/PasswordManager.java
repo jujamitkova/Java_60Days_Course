@@ -20,6 +20,7 @@ public class PasswordManager {
     public static void main(String[] args) {
         PasswordManager manager = new PasswordManager();
         loadOrGenerateKey();
+        //add new update for commit
 
         if (manager.initialize()) {
            manager.run();
